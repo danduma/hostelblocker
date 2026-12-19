@@ -1,0 +1,4 @@
+.omniharness/
+.DS_Store
+*.zip
+dist/
